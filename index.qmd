@@ -1,0 +1,15 @@
+---
+title: "Main Page"
+author: "Nic Schwab"
+date: "11/25/2025 "
+
+---
+
+# Title 
+
+These are words
+
+```{python}
+print("hello world")
+
+```
